@@ -1,0 +1,24 @@
+# Root holds only GuruTech/ and Guru/ (plus the index.js launcher).
+# Runtime state lives inside those folders and must never be committed.
+GuruTech/database/
+GuruTech/data/
+GuruTech/cache/
+GuruTech/temp/
+Guru/session/
+Guru/data/
+Guru/tmp/
+Guru/temp/
+Guru/cache/
+Guru/node_modules/
+node_modules/
+database/
+data/
+session/
+temp/
+tmp/
+cache/
+.env
+.env.*
+*.log
+package-lock.json
+yarn.lock

@@ -1,0 +1,41 @@
+# Dependencies
+node_modules/
+../node_modules/
+
+# Runtime state — created by the bot at run time, never part of the source.
+# GuruTech/database/ holds the SQLite file, its WAL/SHM sidecars, backups
+# and the native-driver probe cache. Settings live there, which is exactly
+# why it must never be committed.
+../GuruTech/database/
+../GuruTech/data/
+../GuruTech/cache/
+../GuruTech/temp/
+database/
+data/
+cache/
+session/
+../session/
+
+# Build output
+June x on/
+.obfuscate-cache.json
+
+# Environment
+.env
+.env.*
+../.env
+../.env.*
+
+# Logs and editor noise
+*.log
+npm-debug.log*
+.DS_Store
+
+# No lockfiles here on purpose: this repo never installs anything. Dependencies
+# are installed only by the public loader image (Vinpink2/June-Ultra).
+package-lock.json
+yarn.lock
+../package-lock.json
+
+# Build-only deps (installed in CI, never committed)
+build/node_modules/
